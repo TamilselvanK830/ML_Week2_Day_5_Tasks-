@@ -306,3 +306,7 @@ plt.show()
 comparison_df.to_csv("model_comparison.csv", index=False)
 importance_df.to_csv("feature_importance.csv", index=False)
 baseline.to_csv("baseline_results.csv", index=False)
+
+print("1. XGBoost, Logistic Regression and Random Forest models were trained and compared using ROC-AUC and F1 scores.")
+print("2. RandomizedSearchCV was used to tune the best two models and improve model performance.")
+print("3. A business threshold was selected to identify at least 75% of potential churners, and feature importance was visualized.")
